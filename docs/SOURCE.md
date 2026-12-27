@@ -1,6 +1,6 @@
 # Source and transparency
 
-The original dashboard interfaces are copied with the owner's permission from [`Mason333xbt/writer`](https://github.com/Mason333xbt/writer), branch `claude/pensive-volta-lathuj`:
+The original dashboard interfaces are copied with the owner's permission from an earlier project of the same author:
 
 - `terminals/21-haiku-desk.html`
 - `terminals/22-haiku-core.html`
