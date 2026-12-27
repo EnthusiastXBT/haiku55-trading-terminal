@@ -31,7 +31,7 @@ class StaticMockupTests(unittest.TestCase):
                 content = (LEGACY / filename).read_text(encoding="utf-8")
                 parser = Tags()
                 parser.feed(content)
-                self.assertIn("@alpha404ai", content)
+                self.assertIn("@EnthusiastXBT", content)
                 self.assertIn('class="watermark"', content)
                 self.assertNotIn("script", parser.tags)
                 self.assertNotIn("button", parser.tags)

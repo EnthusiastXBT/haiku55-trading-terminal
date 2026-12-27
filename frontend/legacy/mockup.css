@@ -1,4 +1,4 @@
-/* ALPHA404 · HAIKU55 STATIC CONCEPT UI.
+/* ENTHUSIAST · HAIKU55 STATIC CONCEPT UI.
    Visual-only, no JS, no price/PnL generator, no timer or controls. */
 :root{--bg:#08040d;--panel:#160c1f;--panel2:#1c1028;--line:#51304f;--muted:#ab91ae;--white:#fff2fa;--pink:#ff3d98;--violet:#a387ff;--green:#4df8c1;--red:#ff698f;--gold:#ffcf88}
 *{box-sizing:border-box}html{min-height:100%;background:var(--bg)}body{margin:0;color:var(--white);font:13px/1.44 ui-monospace,Menlo,Consolas,monospace;min-width:320px;min-height:100vh;background:radial-gradient(ellipse at 50% -30%,#68225c4c,transparent 57%),radial-gradient(ellipse at 100% 15%,#361c5544,transparent 42%),#08040d}
